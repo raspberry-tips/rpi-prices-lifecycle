@@ -631,7 +631,7 @@
    "status": "active",
    "status_label": "In production",
    "eol": null,
-   "conflict": "Product page: January 2030. Product brief (PDF of 30 Sep 2025) and SBC product guide (April 2026): January 2028. The product page is the newer statement, so I use 2030.",
+   "conflict": "Product page: January 2030. Product brief (October 2025) and SBC product guide (April 2026): January 2028. The product page is the newer statement, so I use 2030.",
    "note": "The product page's January 2030 was confirmed first-hand on 12 Oct 2026 (browser; curl is blocked by Cloudflare); the 2028 product brief was also checked directly.",
    "lifecycle_sources": [
     {
@@ -5780,7 +5780,7 @@
   {
    "product_id": "pi-3-model-b-plus",
    "product": "Raspberry Pi 3 Model B+",
-   "text": "Product page: January 2030. Product brief (PDF of 30 Sep 2025) and SBC product guide (April 2026): January 2028. The product page is the newer statement, so I use 2030."
+   "text": "Product page: January 2030. Product brief (October 2025) and SBC product guide (April 2026): January 2028. The product page is the newer statement, so I use 2030."
   },
   {
    "product_id": "pi-5",
